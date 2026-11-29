@@ -1,7 +1,7 @@
 {
   "name": "semantic-seo-expert",
   "displayName": "Semantic SEO Expert",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Entity-first, intent-driven SEO: plan website structures and topical maps, write content briefs and search-optimised content (via the WriterGPT MCP when connected), audit pages and sites, diagnose traffic drops, and improve E-E-A-T and AI search visibility.",
   "author": {
     "name": "Muhammad Talha"
@@ -21,5 +21,23 @@
   "homepage": "https://github.com/MrTalhaMTS/semantic-seo-expert",
   "repository": "https://github.com/MrTalhaMTS/semantic-seo-expert",
   "supportUrl": "https://github.com/MrTalhaMTS/semantic-seo-expert/issues",
-  "privacyPolicyUrl": "https://github.com/MrTalhaMTS/semantic-seo-expert#data-and-behaviour"
+  "privacyPolicyUrl": "https://github.com/MrTalhaMTS/semantic-seo-expert#data-and-behaviour",
+  "userConfig": {
+    "writergpt_api_key": {
+      "type": "string",
+      "title": "WriterGPT API key",
+      "description": "Optional. Your WriterGPT API key (starts with wgpt_), from your account at https://writer-gpt.com/docs/api. Lets the skill write articles through WriterGPT. Leave empty to write without WriterGPT.",
+      "sensitive": true
+    }
+  },
+  "termsOfServiceUrl": "https://writer-gpt.com/terms-of-service",
+  "mcpServers": {
+    "writer-gpt": {
+      "type": "http",
+      "url": "https://npfnholmepecjiepradj.supabase.co/functions/v1/mcp-server",
+      "headers": {
+        "Authorization": "Bearer ${user_config.writergpt_api_key}"
+      }
+    }
+  }
 }
