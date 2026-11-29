@@ -1,0 +1,21 @@
+{
+  "name": "semantic-seo-expert",
+  "displayName": "Semantic SEO Expert",
+  "version": "1.0.0",
+  "description": "Entity-first, intent-driven SEO: plan website structures and topical maps, write content briefs and search-optimised content, audit pages and sites, diagnose traffic drops, and improve E-E-A-T and AI search visibility.",
+  "author": {
+    "name": "Muhammad Talha"
+  },
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "semantic-seo",
+    "topical-map",
+    "content-brief",
+    "content-writing",
+    "site-structure",
+    "e-e-a-t",
+    "ai-search"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
