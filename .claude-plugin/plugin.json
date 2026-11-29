@@ -17,5 +17,9 @@
     "e-e-a-t",
     "ai-search"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/MrTalhaMTS/semantic-seo-expert",
+  "repository": "https://github.com/MrTalhaMTS/semantic-seo-expert",
+  "supportUrl": "https://github.com/MrTalhaMTS/semantic-seo-expert/issues",
+  "privacyPolicyUrl": "https://github.com/MrTalhaMTS/semantic-seo-expert#data-and-behaviour"
 }
