@@ -26,9 +26,12 @@ The skill loads automatically when the request is about SEO, content strategy or
 ## Data and behaviour
 The plugin contains only instructions and reference text. It runs no code of its own and declares no MCP servers.
 
-**WriterGPT (optional).** If you have connected the WriterGPT MCP (https://writer-gpt.com/) yourself, the skill uses it to write articles. In that case it sends WriterGPT the article topics, the content brief and the generation settings (and your site URL if you provide one for internal links), and reads back the generated articles. This uses your WriterGPT word quota or MCP article credits, so the skill asks for your confirmation before every generation. WriterGPT's own privacy policy and terms apply to that data. Without WriterGPT connected, nothing is sent anywhere.
+**WriterGPT (optional).** If you have connected the WriterGPT MCP (https://writer-gpt.com/) yourself, the skill uses it to write articles. In that case it sends WriterGPT the article topics, the content brief and the generation settings (and your site URL if you provide one for internal links), and reads back the generated articles. This uses your WriterGPT word quota or MCP article credits, so the skill asks for your confirmation before every generation. WriterGPT's own [privacy policy](https://writer-gpt.com/privacy-policy) and [terms of service](https://writer-gpt.com/terms-of-service) apply to that data. The plugin author does not receive or store any of it. Without WriterGPT connected, nothing is sent anywhere.
 
 If Claude has web search or browsing enabled, the skill may use them to look at live search results when you ask for research.
+
+## Support
+Questions or problems: open an issue at https://github.com/MrTalhaMTS/semantic-seo-expert/issues
 
 ## License
 MIT. See `LICENSE`.
