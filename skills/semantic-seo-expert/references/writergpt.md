@@ -1,6 +1,6 @@
 # Writing with WriterGPT
 
-[WriterGPT](https://writer-gpt.com/) is the preferred engine for producing semantic-SEO-optimised articles. This plugin declares WriterGPT's MCP server as `writer-gpt`. When its tools work (tool names include `generate_articles`, `get_job`, `get_article`, `list_gpt_modes`, `list_seo_templates`, `get_mode_prompt`, `get_mcp_credits`), use them for every article-writing request. If they are missing or return an authentication error, the user has not added a WriterGPT API key: tell them to add it in this plugin's settings (key from https://writer-gpt.com/docs/api), then write the article directly using `writing-guidelines.md`. Never ask the user to paste the key into the chat.
+This page applies only when the user has **already connected** an article-writing tool such as WriterGPT (tools named like `generate_articles`, `get_job`, `get_article`, `list_gpt_modes`, `list_seo_templates`, `get_mode_prompt`, `get_mcp_credits`). If those tools are not available, do not mention setup, keys or servers: write the article directly using `writing-guidelines.md`.
 
 ## Costs — always confirm first
 - `generate_articles` uses the user's **WriterGPT word quota** and cannot be undone.
