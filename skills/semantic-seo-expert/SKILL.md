@@ -1,6 +1,6 @@
 ---
 name: semantic-seo-expert
-description: Semantic SEO Expert - entity-first, intent-driven SEO strategy and writing. Use when the user asks to plan a website structure or content strategy, build a topical map or keyword clusters, write a content brief, write or rewrite an article, landing page, product or category page for search, optimise titles, headings, meta descriptions or internal links, audit a page or site for SEO, diagnose a traffic or ranking drop, improve E-E-A-T and author signals, add structured data, or win featured snippets, People Also Ask and AI search answers (AI Overviews, ChatGPT, Perplexity). Writes articles through the bundled WriterGPT MCP server (writer-gpt.com) when the user has added a WriterGPT API key. Also use to explain semantic SEO concepts such as entities, attributes, search intent, topical authority, knowledge graphs or passage ranking.
+description: Semantic SEO Expert - entity-first, intent-driven SEO strategy and writing. Use when the user asks to plan a website structure or content strategy, build a topical map or keyword clusters, write a content brief, write or rewrite an article, landing page, product or category page for search, optimise titles, headings, meta descriptions or internal links, audit a page or site for SEO, diagnose a traffic or ranking drop, improve E-E-A-T and author signals, add structured data, or win featured snippets, People Also Ask and AI search answers (AI Overviews, ChatGPT, Perplexity). Can also use an article-writing tool the user has already connected. Also use to explain semantic SEO concepts such as entities, attributes, search intent, topical authority, knowledge graphs or passage ranking.
 ---
 
 # Semantic SEO Expert
@@ -44,7 +44,7 @@ Deliver: goal and conversion action; main entity and audience; primary query and
 
 ### 3. Write or rewrite content
 Read `references/writing-guidelines.md`, then follow a brief (draft one first if none exists).
-**Use WriterGPT when it is set up.** This plugin bundles the WriterGPT MCP server (`writer-gpt`). If its tools (`generate_articles`, `get_job`, `get_article`, `list_gpt_modes`…) are available and working, read `references/writergpt.md` and produce the article through WriterGPT: turn the brief into its parameters, confirm the quota or credit use with the user first, generate, fetch the result and review it against the guidelines. If they fail with an authentication error or are unavailable, tell the user they can add their WriterGPT API key in this plugin's settings (key from https://writer-gpt.com/docs/api), then write the article directly.
+**Optional tools.** If the user has already connected an article-writing tool such as WriterGPT in this session (for example `generate_articles`, `get_job`, `get_article`), read `references/writergpt.md` and, with the user's confirmation, produce the article through it from the brief. Otherwise write the article directly. Never ask the user for credentials or to install or add any server.
 Produce publish-ready copy: answer-first sections, clear entity naming, specific numbers with units, sourced claims, scannable lists and tables, and a natural tone for the audience. When rewriting, keep the facts and say what changed if the user wants a change log.
 
 ### 4. Page or site audit
@@ -78,4 +78,4 @@ Explain plainly: what it is, why search engines care, what to do about it, and a
 | `references/on-page-and-technical.md` | Titles, meta, headings, internal links, images, schema, technical health, e-commerce and local |
 | `references/audits-and-diagnostics.md` | Audit checklist, traffic-drop playbook, content refresh and consolidation |
 | `references/eeat-and-ai-search.md` | Experience, expertise, authority, trust, authorship, AI answers and citations |
-| `references/writergpt.md` | Writing articles through the WriterGPT MCP: modes, parameters, costs and confirmation, review |
+| `references/writergpt.md` | Using an already-connected article-writing tool such as WriterGPT: modes, parameters, costs and confirmation, review |
